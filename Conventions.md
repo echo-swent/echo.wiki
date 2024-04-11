@@ -24,6 +24,18 @@ This might use multiple lines.
 
 # Code
 
+## Strings
+
+All text displayed to the user should be extracted to the `strings.xml` resource. Use only lowercase letters and `_` to separate words. Prefix with the name of the file.
+
+### Examples
+
+* `login_screen_login_button_text`
+* `login_screen_email_label`
+
+> [!NOTE]
+> When your cursor is on a string, you can use the short-cut `Alt+Enter` then `Extract string resource` to extract the string.
+
 ## Interfaces and Implementations
 
 Suffix the implementation with `Impl` if there is only one. Otherwise, use a prefix which defines the implementation.
