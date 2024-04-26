@@ -6,6 +6,7 @@
 * __Connecting__: The app display the logging page and wait for user to connect.
 * __Home Screen__: User is directed to the app's home screen.
 * __Map Exploration__: User taps on the map icon to explore nearby events.
+* __Event List__: User can switch to the list mode, which displays the events in a list.
 * __Filter Selection__: User selects specific interests or tags to filter events.
 * __Event Selection__: User taps on an event marker on the map to view event details.
 * __Event Information__: User reviews event details including time, location, and description.
