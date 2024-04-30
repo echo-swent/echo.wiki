@@ -23,6 +23,7 @@
 * __Start Event Creation__: User taps on the hamburger menu and clicks on create new event.
 * __Event Creation__: User fills in all the event details.
 * __Save Event__: User saves the new event and is redirected to the home screen.
+* __Event modification__: user can modify / delete an already existing event and is redirected to the home screen.
 
 ## Sprint Retrospective Documents
 
