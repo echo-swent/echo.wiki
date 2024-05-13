@@ -53,6 +53,6 @@ In order to import new icons, we cannot just import the whole library of icons f
 
 To see all possible icons, we should refer to [google's icon library](https://fonts.google.com/icons?icon.platform=android)
 
-You can use the icon as a painter in compose with the painterResource(id = R.drawable.icon_id) method. Beware that the color/tint you set manually in the XML file will be overwritten by the theme, therefore if you face any problems with this you can just put any hexadecimal color. 
+You can use the icon as a painter in compose with the painterResource(id = R.drawable.icon_id) method. Beware that the color/tint you set manually in the XML file will be overwritten by the theme, therefore if you face any problems with this you can just remove the field or put a random hexadecimal color. 
 
 
